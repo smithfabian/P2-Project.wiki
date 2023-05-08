@@ -1,4 +1,4 @@
-# JavaFX Application: Login and Admin/User Dashboard
+# P2-Project: Sales data management system
 
 This JavaFX application provides an interface for logging in as either an admin or a user, each with different privileges and access to data. The application consists of various pages with functionalities as described below.
 
