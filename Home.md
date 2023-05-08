@@ -31,7 +31,7 @@ The user page consists of the following features:
 
 ## Sales Data Page
 
-<img width="1112" alt="image" src="https://user-images.githubusercontent.com/33810210/236926340-8ca1da1c-b841-4b3b-a1bd-13119243bfed.png">
+<img width="1112" alt="image" src="https://user-images.githubusercontent.com/33810210/236926610-af5fa085-f711-466c-9025-80cae012918d.png">
 The sales data page consists of the following features:
 
 1. **Back Button**: Located in the top left corner, it navigates back to the previous page.
